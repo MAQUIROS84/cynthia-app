@@ -1,0 +1,106 @@
+:root {
+  --bg-color: var(--tg-theme-bg-color, #18181b);
+  --secondary-bg: var(--tg-theme-secondary-bg-color, #27272a);
+  --text-color: var(--tg-theme-text-color, #f4f4f5);
+  --hint-color: var(--tg-theme-hint-color, #a1a1aa);
+  --accent-color: var(--tg-theme-button-color, #3b82f6);
+  --accent-text: var(--tg-theme-button-text-color, #ffffff);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding-bottom: 72px; /* Espacio para la barra inferior */
+}
+
+.app-header {
+  padding: 16px;
+  background-color: var(--secondary-bg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-info h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--accent-color);
+  color: var(--accent-text);
+}
+
+.tab-content {
+  padding: 16px;
+}
+
+.card {
+  background-color: var(--secondary-bg);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--hint-color);
+  line-height: 1.4;
+}
+
+/* Barra de pestañas inferior */
+.tab-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 62px;
+  background-color: var(--secondary-bg);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 100;
+}
+
+.tab-btn {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--hint-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.tab-btn .icon {
+  font-size: 1.25rem;
+}
+
+.tab-btn.active {
+  color: var(--accent-color);
+  font-weight: 600;
+}
