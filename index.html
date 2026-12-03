@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Cynthia Hub</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-info">
+      <h1>Cynthia Hub</h1>
+      <span id="user-badge" class="badge">Conectando...</span>
+    </div>
+  </header>
+
+  <!-- Contenedor dinámico donde se pinta la pestaña activa -->
+  <main id="tab-content" class="tab-content"></main>
+
+  <!-- Barra inferior fija de pestañas (se genera dinámicamente desde app.js) -->
+  <nav id="tab-bar" class="tab-bar"></nav>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
